@@ -1,0 +1,26 @@
+{
+  "empresa": {
+    "nome": "TechNova Soluções",
+    "descricao": "A TechNova Soluções oferece serviços de desenvolvimento de software, automação de processos e suporte de TI para pequenas e médias empresas.",
+    "missao": "Ajudar empresas a crescer por meio de tecnologia simples e eficiente.",
+    "valores": ["Inovação", "Transparência", "Foco no cliente", "Qualidade"]
+  },
+  "faq": [
+    {
+      "pergunta": "quais serviços vocês oferecem",
+      "resposta": "Oferecemos desenvolvimento de software sob medida, integração de sistemas, automação de processos e suporte técnico." 
+    },
+    {
+      "pergunta": "qual o horário de atendimento",
+      "resposta": "Nosso atendimento funciona de segunda a sexta, das 8h às 18h (horário de Brasília)."
+    },
+    {
+      "pergunta": "como entrar em contato",
+      "resposta": "Você pode entrar em contato pelo e-mail contato@technova.com.br ou pelo telefone (11) 4000-1234."
+    },
+    {
+      "pergunta": "onde vocês estão localizados",
+      "resposta": "Estamos localizados na Avenida Paulista, 1000, São Paulo - SP."
+    }
+  ]
+}
